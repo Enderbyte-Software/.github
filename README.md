@@ -1,2 +1,5 @@
-# .github
-Special Github repository that you can use to add a README.md to your public organization profile.
+# Enderbyte Software
+The name of this organization is based off of a rock. You can learn more about it [here](https://en.wikipedia.org/wiki/Enderbite).
+
+## Current Projects
+- PuzzleCraft
